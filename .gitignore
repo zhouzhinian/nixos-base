@@ -1,0 +1,7 @@
+# NixOS / nix 构建产物
+result
+result-*
+.direnv/
+
+# 编辑器
+*.swp

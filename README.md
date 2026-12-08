@@ -75,7 +75,6 @@ sudo nixos-rebuild switch
 - `system.stateVersion = "27.05"` 只在首次安装时确定，**不要随手修改**。
 
 - 用户名 `zhinian`、hostname `Me` 密码是1 ，都是写死的，换机器时记得同步修改 `configuration.nix`。
-# nixos-base
 
 ## 桌面截图
 
