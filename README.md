@@ -23,6 +23,7 @@
 | `configuration.nix` | 主配置（引导、网络、用户、桌面、软件包、字体等） |
 | `README.md` | 本文件 |
 | `nixos.webp` | 桌面壁纸（3840×2160，WebP） |
+| `screenshot.webp` | 桌面截图（GNOME 应用列表，1914×1071） |
 
 ## 使用
 
@@ -75,3 +76,7 @@ sudo nixos-rebuild switch
 
 - 用户名 `zhinian`、hostname `Me` 密码是1 ，都是写死的，换机器时记得同步修改 `configuration.nix`。
 # nixos-base
+
+## 桌面截图
+
+![桌面截图](screenshot.webp)
