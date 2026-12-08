@@ -13,7 +13,7 @@
 
 ## 壁纸
 
-![NixOS 壁纸](nixos.png)
+![NixOS 壁纸](nixos.webp)
 
 ## 目录结构
 
@@ -22,7 +22,7 @@
 | `flake.nix` | 入口：nixpkgs 输入 + `nixosConfigurations.Me` |
 | `configuration.nix` | 主配置（引导、网络、用户、桌面、软件包、字体等） |
 | `README.md` | 本文件 |
-| `nixos.png` | 桌面壁纸（3840×2160） |
+| `nixos.webp` | 桌面壁纸（3840×2160，WebP） |
 
 ## 使用
 
