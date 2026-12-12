@@ -17,7 +17,8 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  # 使用默认内核（VM 场景更稳，避免 latest 引入回归）
+  # Use latest kernel.
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   # 开启硬件加速
   hardware.graphics.enable = true;
