@@ -17,11 +17,15 @@
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  # Use latest kernel.
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  # 使用默认内核（VM 场景更稳，避免 latest 引入回归）
 
   # 开启硬件加速
   hardware.graphics.enable = true;
+
+  # VM 支持：QEMU guest agent（优雅关机 / 查询 IP）
+  services.qemuGuest.enable = true;
+  # SPICE 显示：剪贴板共享 / 分辨率自适应
+  services.spice-vdagentd.enable = true;
   # ------------------------------------------------------------------
   # 网络 / 时区
   # ------------------------------------------------------------------

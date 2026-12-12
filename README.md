@@ -47,8 +47,9 @@ sudo nixos-rebuild switch --rollback
 **这两者没有提交到本仓库**。在新机器上先克隆并补齐：
 
 ```bash
-  cd/mnt/etc/nixos/
-  git clone https://github.com/zhouzhinian/nixos-base.git 
+  mkdir -p /mnt/etc/nixos
+  cd /mnt/etc/nixos
+  git clone https://github.com/zhouzhinian/nixos-base.git
 
 # 然后把文件夹nixos-base里的文件复制或者移动到 /etc/nixos/ 目录下 接着安装
 # 第一次安装nixos-install只会读取configuration.nix的内容
